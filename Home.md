@@ -1,8 +1,8 @@
 ## Welcome to the napari-NanoPyx wiki!
-<a href="https://www.youtube.com/watch?v=iAdgusBAU0Q"><img width="423" alt="image" src="https://github.com/HenriquesLab/NanoPyx/assets/7071808/4403d895-76a8-4050-bfd7-9317516a8f3e">
 
 This repository contains the napari plugin implementing NanoPyx.
-
+![image](https://github.com/HenriquesLab/NanoPyx/assets/7071808/ef7aa814-16ba-4947-a69f-1f096d70370e)
+<a href="https://www.youtube.com/watch?v=iAdgusBAU0Q"><img width="423" alt="image" src="https://github.com/HenriquesLab/NanoPyx/assets/7071808/4403d895-76a8-4050-bfd7-9317516a8f3e">
 
 ### What is the NanoPyx 🔬 Library?
 NanoPyx is a library specialized in the analysis of light microscopy and super-resolution data.
